@@ -1,4 +1,4 @@
-#Employee payroll Calculator
+#======Employee payroll Calculator======
 
 Employee_Id = input ("Employee ID:")
 Employee_Name = input ("Enter employee name:")
@@ -13,6 +13,7 @@ hra = basic_salary * .20
 Dearness_allowance = basic_salary * .10
 Travel_allowance = basic_salary * .12
 shift_allowance = basic_salary * .15
+
 #deductions
 
 pf = basic_salary * .24
