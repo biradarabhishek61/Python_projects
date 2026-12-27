@@ -3,13 +3,13 @@ print("     AVALANCHE SUPERMARKET")
 print("          BILLING")
 print("================================")
 
-# Creating an empty dictionary
+# Creats an empty dictionary
 products = {}
 
-# Taking number of products
+# Takes number of products
 n = int(input("Enter number of products: "))
 
-# Getting product details
+# Gets product details
 for i in range(n):
 
     print("\nProduct", i + 1)
@@ -18,7 +18,7 @@ for i in range(n):
     price = float(input("Enter product price: "))
     quantity = int(input("Enter quantity: "))
 
-    # Storing product details
+    # Stores product details
     products[name] = {
         "price": price,
         "quantity": quantity
@@ -66,7 +66,7 @@ tax = amount_after_discount * 5 / 100
 final_amount = amount_after_discount + tax
 
 
-# Printing bill summary
+# Prints bill summary
 print("\n================================")
 print("Subtotal:          Rs.", subtotal)
 print("Discount:          Rs.", discount)
