@@ -14,6 +14,8 @@ for name, marks in students.items():
 
     total = sum(marks)
     average = total / len(marks)
+    
+#functions to classify grades
 
     if marks[0] < 36 or marks[1] < 36 or marks[2] < 36 or marks[3] < 36 or marks[4] < 36:
         grade = "F"
