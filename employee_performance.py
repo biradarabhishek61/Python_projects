@@ -1,5 +1,5 @@
 
-# Sales Representative Performance Analysis
+#======Sales Representative Performance Analysis======
 
 # Function to calculate total sales
 def calculate_total(sales):
@@ -29,7 +29,7 @@ def classify_performance(sale):
         return "Needs Improvement"
 
 
-# Function to generate sales summary
+# generates sales summary
 def generate_summary(names, sales):
 
     total = calculate_total(sales)
@@ -52,15 +52,12 @@ def generate_summary(names, sales):
     print("Lowest Performer:", names[lowest_index])
     print("Lowest Sales:", lowest)
 
-
-# Main Program
-
 names = []
 sales = []
 
 n = int(input("Enter number of employees: "))
 
-# Get employee details
+# Gets employee details
 for i in range(n):
 
     print("\nEmployee", i + 1)
@@ -72,7 +69,7 @@ for i in range(n):
     sales.append(sale)
 
 
-# Display employee performance
+# Displays employee performance
 print("\n========== EMPLOYEE PERFORMANCE ==========")
 
 for i in range(n):
@@ -81,6 +78,4 @@ for i in range(n):
 
     print(names[i], "-", sales[i], "-", performance)
 
-
-# Generate final summary
 generate_summary(names, sales)
